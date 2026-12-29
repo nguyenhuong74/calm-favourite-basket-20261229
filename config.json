@@ -1,0 +1,11 @@
+{
+  "name": "Calm Favourite Basket",
+  "kind": "favourite",
+  "assetClass": "prediction",
+  "fracPerSymbol": 0.01,
+  "maxPicks": 8,
+  "minTradeFrac": 0.002,
+  "maxDrawdown": 0.02,
+  "threshold": 0.004,
+  "allowShort": false
+}
